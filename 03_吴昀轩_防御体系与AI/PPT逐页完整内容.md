@@ -1,5 +1,7 @@
 # 吴昀轩｜防御体系与AI
 
+> **新版框架入口（2026-11-17）：**请先读[《单项技术六页详解·聚焦版提纲》](第三部分_单项技术六页详解_聚焦版提纲.md)。新版P23–P28连续讲解“结合物理约束的时序异常检测”，P21、P22、P29、P30精简承接。本文以下仍为旧版逐页文案，尚未按新框架重写，旧图表与页码含义不直接对应新版。
+
 本包缩写首读：人工智能（Artificial Intelligence，AI）；信息技术（Information Technology，IT）；运行技术（Operational Technology，OT）；工业控制系统（Industrial Control Systems，ICS）；监控与数据采集（Supervisory Control and Data Acquisition，SCADA）；人机界面（Human–Machine Interface，HMI）；可编程逻辑控制器（Programmable Logic Controller，PLC）；远程终端单元（Remote Terminal Unit，RTU）；虚拟专用网络（Virtual Private Network，VPN）；多因素认证（Multi-Factor Authentication，MFA）；能源管理系统（Energy Management System，EMS）；电池管理系统（Battery Management System，BMS）；分布式能源资源（Distributed Energy Resources，DER）；机器学习（Machine Learning，ML）；深度神经网络（Deep Neural Network，DNN）；支持向量机（Support Vector Machine，SVM）；安全水处理试验台（Secure Water Treatment，SWaT）。此段是阅读准备，不计入演讲稿。
 
 研究截止：2026-11-03。共10页；正文是制作材料，不是PPT文件。引用编号在本包与全组书目一致。先读完整讲稿，再按逐页内容制作。
