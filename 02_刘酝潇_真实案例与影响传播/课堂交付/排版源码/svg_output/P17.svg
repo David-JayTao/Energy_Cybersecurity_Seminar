@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial" data-pptx-page-role="content">
+<rect width="1280" height="720" fill="#292723"/>
+<g id="question" data-pptx-bounds="53 68 406 546"><text x="52" y="131" font-size="56" fill="#F5F0E7" font-weight="bold">影响会扩到</text><text x="52" y="214" font-size="56" fill="#F5F0E7" font-weight="bold">哪里？</text><text x="52" y="338" font-size="56" fill="#F1AD84" font-weight="bold">又会持续</text><text x="52" y="421" font-size="56" fill="#F1AD84" font-weight="bold">多久？</text><text x="55" y="575" font-size="22" fill="#E8DCCD">从案例提炼的工程判断</text></g>
+<rect id="split-background" x="473" y="0" width="807" height="720" fill="#F5F0E7" data-pptx-role="decoration"/>
+<g id="conditions" data-pptx-bounds="529 90 695 552"><text x="530" y="146" font-size="36" font-weight="bold" fill="#A83121">权限决定可影响的设备</text><text x="530" y="199" font-size="24" fill="#252522">区分只读账号、单站操作和跨站操作权限。</text><path d="M531 239H1224" stroke="#82776C"/>
+<text x="530" y="301" font-size="36" font-weight="bold" fill="#A83121">供电条件决定失电范围</text><text x="530" y="354" font-size="24" fill="#252522">查清替代路径是否可用，能承载多少负荷。</text><path d="M531 394H1224" stroke="#82776C"/>
+<text x="530" y="456" font-size="36" font-weight="bold" fill="#A83121">恢复条件决定中断时长</text><text x="530" y="508" font-size="24" fill="#252522">人员到场、站点距离、通信和工具都会影响速度。</text><text x="530" y="585" font-size="17" fill="#665C52">分析依据　E-ISAC / SANS，2016　·　NIST SP 800-82 Rev. 3</text></g><text x="1224" y="681" text-anchor="end" font-size="20" fill="#665C52">P17</text>
+</svg>

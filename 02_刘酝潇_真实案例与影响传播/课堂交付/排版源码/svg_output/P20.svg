@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial" data-pptx-page-role="content">
+<rect width="1280" height="720" fill="#292723"/>
+<text x="53" y="95" font-size="56" font-weight="bold" fill="#F5F0E7">把两个问题交给下一部分</text><text x="1224" y="69" font-size="20" text-anchor="end" fill="#E8DCCD">P20</text>
+<g id="operations" data-pptx-bounds="55 167 1168 183"><text x="55" y="265" font-size="94" font-family="Arial" font-weight="bold" fill="#F1AD84">01</text><text x="240" y="227" font-size="40" font-weight="bold" fill="#F5F0E7">如何核验一次操作？</text><text x="242" y="280" font-size="25" fill="#E8DCCD">核对操作者权限、指令的目标设备，以及现场状态是否符合预期。</text><path d="M57 341H1224" stroke="#82776C"/></g>
+<g id="recovery" data-pptx-bounds="55 372 1168 169"><text x="55" y="478" font-size="94" font-family="Arial" font-weight="bold" fill="#F1AD84">02</text><text x="240" y="435" font-size="40" font-weight="bold" fill="#F5F0E7">如何判断可以恢复到哪一步？</text><text x="242" y="491" font-size="25" fill="#E8DCCD">依据可核实的现场信息，选择继续运行、降级、停运或重启。</text></g>
+<text x="55" y="635" font-size="25" fill="#F1AD84">吴昀轩　/　技术方案与验证证据</text>
+</svg>
