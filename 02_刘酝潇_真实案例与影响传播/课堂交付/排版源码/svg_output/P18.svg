@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial" data-pptx-page-role="content">
+<rect width="1280" height="720" fill="#F5F0E7"/>
+<image href="../images/pipeline.jpg" x="0" y="0" width="477" height="666" preserveAspectRatio="xMidYMid slice"/>
+<rect x="0" y="666" width="477" height="54" fill="#292723"/>
+<text x="20" y="699" font-size="15" fill="#F5F0E7">输油设施场景示意　·　John Vachon / NARA</text>
+<text x="525" y="90" font-size="49" font-weight="bold" fill="#252522">为什么决定停运管道？</text><text x="528" y="138" font-size="23" fill="#665C52">科洛尼尔管道　/　美国，2021 年 5 月</text>
+<g id="timeline" data-pptx-bounds="528 178 691 467"><path d="M539 213V570" stroke="#82776C" stroke-width="2"/><circle cx="539" cy="215" r="6" fill="#A83121"/><circle cx="539" cy="382" r="8" fill="#A83121"/><circle cx="539" cy="539" r="6" fill="#A83121"/>
+<text x="572" y="222" font-size="23" font-weight="bold" fill="#A83121">5 月 7 日</text><text x="571" y="272" font-size="27" font-weight="bold" fill="#252522">业务 IT 系统发现勒索攻击</text><text x="572" y="315" font-size="22" fill="#665C52">当时尚难判断入侵范围及其对运行的影响。</text>
+<text x="572" y="392" font-size="37" font-weight="bold" fill="#A83121">运营方下达停运指令</text><text x="572" y="439" font-size="22" fill="#252522">为隔离并遏制威胁，暂停燃料管道运输。</text><text x="572" y="476" font-size="20" fill="#665C52">公开证据支持运营处置这一环节。</text>
+<text x="572" y="548" font-size="23" font-weight="bold" fill="#A83121">5 月 12 日晚</text><text x="572" y="591" font-size="27" font-weight="bold" fill="#252522">开始恢复管道服务</text><text x="572" y="632" font-size="22" fill="#665C52">燃料运抵终端仍需时间，地区库存也有差异。</text></g>
+<text x="528" y="685" font-size="15" fill="#665C52">美国众议院听证记录、DOE、EIA，2021</text><text x="1224" y="685" text-anchor="end" font-size="20" fill="#665C52">P18</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial" data-pptx-page-role="content">
+<rect id="background" data-pptx-role="background" width="1280" height="720" fill="#142B46"/>
+<g id="heading" data-pptx-bounds="56 35 1168 114"><text x="56" y="57" font-size="18" font-weight="bold" fill="#E4A23A">从案例交给技术部分　/　刘酝潇 → 吴昀轩</text><text x="56" y="128" font-size="44" font-weight="bold" fill="#FFFFFF">下一步，怎样核验操作、可靠恢复？</text></g>
+<g id="authorization" data-pptx-bounds="56 185 1168 179"><text x="56" y="275" font-size="80" font-weight="bold" fill="#E4A23A">01</text><text x="224" y="247" font-size="36" font-weight="bold" fill="#FFFFFF">账号登录成功后，怎样判断这次操作可信？</text><text x="224" y="304" font-size="28" fill="#CED7DF">核对授权、操作对象与现场结果能否相互印证。</text><line x1="56" x2="1224" y1="356" y2="356" stroke="#58697A"/></g>
+<g id="continuity" data-pptx-bounds="56 390 1168 158"><text x="56" y="479" font-size="80" font-weight="bold" fill="#E4A23A">02</text><text x="224" y="450" font-size="36" font-weight="bold" fill="#FFFFFF">系统受影响时，依据什么选择运行方式？</text><text x="224" y="509" font-size="28" fill="#CED7DF">继续运行、降级、停运和重启，都需要可信的现场信息。</text></g>
+<g id="handoff" data-pptx-bounds="56 559 1168 65"><text x="56" y="605" font-size="24" fill="#E4A23A">带着这两个问题，看下一部分的技术怎样支持决策，以及怎样验证效果。</text></g>
+<g id="footer" data-pptx-role="footer" data-pptx-bounds="56 655 1168 50"><line x1="56" x2="1224" y1="655" y2="655" stroke="#CED7DF" stroke-width="1"/><text x="56" y="687" font-size="14" fill="#CED7DF">依据　两起事件的工程问题归纳　·　下一部分由吴昀轩介绍技术与验证证据</text><text x="1224" y="687" text-anchor="end" font-size="18" fill="#CED7DF">P20</text></g>
+</svg>

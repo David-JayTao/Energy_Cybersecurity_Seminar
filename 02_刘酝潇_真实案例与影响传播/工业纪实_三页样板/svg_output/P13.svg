@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial" data-pptx-page-role="content">
+<rect width="1280" height="720" fill="#F5F0E7"/>
+<text x="54" y="92" font-size="54" font-weight="bold" fill="#252522">典型配电控制系统</text>
+<text x="57" y="139" font-size="24" fill="#665C52">控制中心发出指令，RTU 转达，断路器执行分合闸。</text>
+<text x="1224" y="72" text-anchor="end" font-size="20" fill="#665C52">P13</text>
+<g id="domains" data-pptx-bounds="54 185 1172 390" fill="#252522" font-size="23" font-weight="bold">
+<text x="57" y="216">业务 IT</text><text x="327" y="216">控制中心 OT</text><text x="708" y="216">现场设备</text>
+<path d="M56 232H235 M325 232H635 M707 232H1224" fill="none" stroke="#82776C" stroke-width="1.4"/>
+<path d="M280 230V575" fill="none" stroke="#82776C" stroke-width="1.4" stroke-dasharray="5 7"/>
+<text x="265" y="554" text-anchor="end" font-size="18" font-weight="normal" fill="#665C52">受控访问边界</text><g id="workstations" fill="none" stroke="#252522" stroke-width="2.2">
+<path d="M109 270H186V318H109Z M148 318V331 M127 331H169 M120 284H174 M120 295H157"/>
+<path d="M426 261H537V320H426Z M481 320V332 M449 332H515 M439 305H456V285H478V300H496V278H522"/>
+<path d="M755 264H830V326H755Z M770 272V318 M784 272V318 M796 282H815 M796 294H815 M796 306H815"/>
+<path d="M1035 297H1066 M1072 297L1126 270 M1136 297H1166" />
+<circle cx="1070" cy="297" r="4" fill="#F5F0E7"/><circle cx="1132" cy="297" r="4" fill="#F5F0E7"/></g>
+<g id="labels" fill="#252522" font-size="27" font-weight="bold">
+<text x="148" y="376" text-anchor="middle">办公与维护</text>
+<text x="481" y="376" text-anchor="middle">SCADA / HMI</text>
+<text x="793" y="376" text-anchor="middle">RTU 现场终端</text>
+<text x="1101" y="376" text-anchor="middle">断路器</text>
+</g>
+<g id="command" fill="#A83121">
+<path d="M481 421H1101" fill="none" stroke="#A83121" stroke-width="3"/>
+<circle cx="481" cy="421" r="5"/><circle cx="793" cy="421" r="6"/><polygon points="1101,421 1086,413 1086,429"/>
+<text x="481" y="407" font-size="19">控制指令</text><text x="963" y="407" font-size="19">执行分合闸</text></g>
+<g id="feedback" fill="#385964">
+<path d="M1101 475H481" fill="none" stroke="#385964" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="1101" cy="475" r="5"/><circle cx="793" cy="475" r="6"/><polygon points="481,475 496,467 496,483"/>
+<text x="808" y="505" font-size="19">状态反馈：开关位置与量测</text></g>
+</g><g id="feeder" data-pptx-bounds="323 576 902 62" fill="#252522">
+<text x="326" y="597" font-size="22" font-weight="bold">一次供电</text><text x="477" y="597" font-size="19">上游电源</text>
+<path d="M566 589H778 M800 589H836 M859 589H1113 M1113 573V605" fill="none" stroke="#252522" stroke-width="3"/>
+<circle cx="789" cy="589" r="11" fill="none" stroke="#252522" stroke-width="2"/><circle cx="848" cy="589" r="11" fill="none" stroke="#252522" stroke-width="2"/>
+<text x="817" y="625" text-anchor="middle" font-size="18">合闸触点</text><text x="1134" y="597" font-size="19">负荷</text></g>
+<text x="55" y="686" font-size="15" fill="#665C52">教学简图　·　NIST SP 800-82 Rev. 3，§2.3</text>
+</svg>

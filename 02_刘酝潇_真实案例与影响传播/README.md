@@ -33,3 +33,7 @@
 代码仅用于维护，无需运行即可使用成品。`build_part2.py`生成核心文字和计时，`draw_part2.py`生成图源，`render_part2.py`生成PNG并解析Mermaid，`validate_part2.py`验收本人目录。不要运行全组旧生成器覆盖新版。
 
 检查结果：[验收JSON](验收结果.json)｜[交付文件清单及哈希](交付文件清单.json)｜[恢复核验记录](恢复核验记录.json)。
+
+## 最新课堂交付
+
+[P11–P20 课堂终稿、预览与排版源码](课堂交付/README.md)。

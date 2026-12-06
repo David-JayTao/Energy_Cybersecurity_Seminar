@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "filename": "substation.jpg",
+      "query": "electricity substation",
+      "query_variants": [
+        "electrical substation",
+        "power distribution substation"
+      ],
+      "slide": "02_P12",
+      "purpose": "真实电力设施场景，非2015事件现场，设备与线路清晰可辨",
+      "orientation": "landscape",
+      "min_width": 1600,
+      "min_height": 900,
+      "status": "Sourced",
+      "candidate_page": 1,
+      "provider": "wikimedia",
+      "license_tier": "attribution-required"
+    },
+    {
+      "filename": "pipeline.jpg",
+      "query": "oil pipeline valves",
+      "query_variants": [
+        "petroleum pipeline",
+        "oil pipeline facility"
+      ],
+      "slide": "08_P18",
+      "purpose": "真实燃料管线设施通用场景，非2021事件现场",
+      "orientation": "landscape",
+      "min_width": 1600,
+      "min_height": 900,
+      "status": "Sourced",
+      "candidate_page": 1,
+      "provider": "wikimedia",
+      "license_tier": "no-attribution"
+    }
+  ]
+}
