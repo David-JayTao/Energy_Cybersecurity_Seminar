@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial" data-pptx-page-role="content">
+<rect width="1280" height="720" fill="#F5F0E7"/>
+<rect x="758" y="0" width="522" height="720" fill="#292723"/>
+<text x="53" y="87" font-size="55" font-weight="bold" fill="#252522">谁改变了运行状态？</text>
+<text x="56" y="137" font-size="24" fill="#665C52">两起网络事件，两种中断机制。</text>
+<text x="1224" y="70" text-anchor="end" font-size="20" fill="#E8DCCD">P19</text>
+<g id="cases" data-pptx-bounds="232 183 995 90" font-weight="bold">
+<text x="240" y="223" font-size="46" fill="#A83121">直接控制</text>
+<text x="810" y="223" font-size="46" fill="#F1AD84">运营决策</text>
+<text x="242" y="265" font-size="22" fill="#665C52">2015　乌克兰配电</text>
+<text x="812" y="265" font-size="22" fill="#E8DCCD">2021　科洛尼尔管道</text>
+</g>
+<g id="criteria" data-pptx-bounds="54 300 155 300" font-size="19" font-weight="bold" fill="#665C52">
+<text x="55" y="326">初始系统</text><text x="55" y="386">传播环节</text><text x="55" y="459" fill="#252522">动作主体</text><text x="55" y="530">服务后果</text><text x="55" y="592">恢复重点</text></g><g id="comparison-left" data-pptx-bounds="220 282 485 327" fill="#252522" font-size="25">
+<path d="M220 288H704 M220 409H704 M220 480H704" stroke="#82776C" fill="none"/>
+<text x="242" y="327">企业业务网络</text><text x="242" y="387">既有控制功能遭滥用</text><text x="240" y="458" font-size="33" font-weight="bold" fill="#A83121">攻击者操作断路器</text><text x="242" y="531">部分配电客户失去供电</text><text x="242" y="593">恢复送电与可信远控</text></g>
+<g id="comparison-right" data-pptx-bounds="802 282 424 327" fill="#F5F0E7" font-size="25">
+<path d="M810 288H1224 M810 409H1224 M810 480H1224" stroke="#A79A8D" fill="none"/>
+<text x="812" y="327">企业业务 IT 系统</text><text x="812" y="387">威胁范围不明，运营方处置</text><text x="810" y="458" font-size="33" font-weight="bold" fill="#F1AD84">运营方决定停运</text><text x="812" y="531">燃料运输中断</text><text x="812" y="593">确认安全，逐步恢复运输</text></g>
+<text x="55" y="683" font-size="15" fill="#665C52">E-ISAC / SANS，2016　·　美国众议院听证记录，2021-06-09</text>
+</svg>

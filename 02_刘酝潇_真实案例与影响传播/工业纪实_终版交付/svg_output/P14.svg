@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial" data-pptx-page-role="content">
+<rect width="1280" height="720" fill="#F5F0E7"/>
+<text x="54" y="93" font-size="54" font-weight="bold" fill="#252522">能登录，怎样变成能操作？</text><text x="1224" y="69" text-anchor="end" font-size="20" fill="#665C52">P14</text>
+<g id="conditions" data-pptx-bounds="56 154 1168 183"><text x="57" y="196" font-size="24" font-weight="bold" fill="#665C52">调查重建的访问条件</text><path d="M56 220H1224" stroke="#82776C" stroke-width="2" stroke-dasharray="8 8"/><text x="56" y="278" font-size="32" fill="#252522">业务网络遭入侵</text><text x="447" y="278" font-size="32" fill="#252522">凭据及远程访问遭滥用</text><text x="969" y="278" font-size="32" fill="#252522">进入控制环境</text><text x="56" y="324" font-size="22" fill="#665C52">联合报告归纳了这些条件。不同配电企业的具体过程有差异。</text></g>
+<g id="effects" data-pptx-bounds="56 382 1168 244"><rect x="56" y="382" width="1168" height="244" fill="#292723"/><text x="86" y="432" font-size="23" font-weight="bold" fill="#F1AD84">报告记载的操作与结果</text><text x="86" y="511" font-size="42" font-weight="bold" fill="#F5F0E7">既有控制功能被用于非授权分闸</text><text x="88" y="566" font-size="25" fill="#E8DCCD">开关状态改变后，部分下游客户失去供电。</text></g>
+<text x="56" y="682" font-size="15" fill="#665C52">E-ISAC / SANS，2016，正文第 1–3、5–9 页</text>
+</svg>

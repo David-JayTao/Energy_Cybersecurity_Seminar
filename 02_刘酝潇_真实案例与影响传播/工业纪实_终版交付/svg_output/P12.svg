@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial" data-pptx-page-role="content">
+<rect width="1280" height="720" fill="#F5F0E7"/>
+<image href="../images/ukraine.jpg" x="0" y="0" width="1280" height="421" preserveAspectRatio="xMidYMax slice"/>
+<rect x="0" y="386" width="1280" height="35" fill="#252522"/>
+<text x="54" y="409" font-size="16" fill="#F5F0E7">乌克兰变电设施，2007 年　/　Novoklimov · CC BY 4.0　/　设施场景示意</text>
+<text x="1226" y="409" text-anchor="end" font-family="Arial" font-size="18" fill="#F5F0E7">P12</text>
+<g id="scale" data-pptx-bounds="53 430 350 190"><text x="53" y="548" font-family="Arial" font-size="121" font-weight="bold" fill="#A83121">22.5</text><text x="305" y="545" font-size="49" font-weight="bold" fill="#A83121">万</text><text x="58" y="593" font-size="26" fill="#252522">受影响配电客户数（约）</text></g>
+<line x1="426" y1="460" x2="426" y2="648" stroke="#82776C"/>
+<g id="event" data-pptx-bounds="455 440 775 208" fill="#252522"><text x="463" y="473" font-size="19" font-weight="bold">2015 年 12 月 23 日</text><text x="461" y="538" font-size="48" font-weight="bold">乌克兰区域配电中断</text><text x="463" y="590" font-size="26">涉及 3 家区域配电企业，各地停电 1–6 小时。</text><text x="463" y="631" font-size="22" fill="#665C52">部分区域恢复供电后，自动化运行仍受限。</text></g>
+<text x="56" y="688" font-size="15" fill="#665C52">E-ISAC / SANS，2016　·　DOE / DHS，2017</text>
+</svg>

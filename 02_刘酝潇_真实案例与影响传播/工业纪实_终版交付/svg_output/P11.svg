@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial" data-pptx-page-role="content">
+<rect width="1280" height="720" fill="#292723"/>
+<g id="headline" data-pptx-bounds="52 50 1150 251"><text x="54" y="82" font-size="22" fill="#F1AD84">第二部分　/　刘酝潇</text><text x="49" y="192" font-size="73" font-weight="bold" fill="#F5F0E7">能源运行为什么会中断？</text><text x="56" y="265" font-size="28" fill="#E8DCCD">从现场开关动作，到运营方的停运决定。</text></g>
+<g id="cases" data-pptx-bounds="56 338 1168 283"><path d="M56 342H1224 M56 482H1224" stroke="#82776C" fill="none"/><text x="56" y="422" font-size="52" font-family="Arial" font-weight="bold" fill="#F1AD84">2015</text><text x="278" y="400" font-size="31" font-weight="bold" fill="#F5F0E7">乌克兰配电</text><text x="278" y="446" font-size="24" fill="#E8DCCD">攻击者操作断路器，部分客户失去供电。</text><text x="56" y="561" font-size="52" font-family="Arial" font-weight="bold" fill="#F1AD84">2021</text><text x="278" y="539" font-size="31" font-weight="bold" fill="#F5F0E7">科洛尼尔管道</text><text x="278" y="585" font-size="24" fill="#E8DCCD">业务系统遭勒索后，运营方决定暂停运输。</text></g>
+<text x="1224" y="681" font-size="19" text-anchor="end" fill="#E8DCCD">P11</text>
+</svg>

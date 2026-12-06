@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "filename": "substation.jpg",
+      "slide": "",
+      "purpose": "",
+      "search_query": "electricity substation",
+      "matched_query": "electrical substation",
+      "orientation": "landscape",
+      "provider": "wikimedia",
+      "stage": "all",
+      "title": "Norris Dam Electrical Substation - Norris, Tennessee - March 8, 2015.jpg",
+      "author": "David Ratledge",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Norris_Dam_Electrical_Substation_-_Norris,_Tennessee_-_March_8,_2015.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Norris_Dam_Electrical_Substation_-_Norris%2C_Tennessee_-_March_8%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "license_tier": "attribution-required",
+      "attribution_required": true,
+      "width": 4735,
+      "height": 3157,
+      "attribution_text": "substation.jpg — \"Norris Dam Electrical Substation - Norris, Tennessee - March 8, 2015.jpg\" by David Ratledge via Wikimedia Commons — license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)",
+      "selection_method": "visual-thumbnail",
+      "status": "promoted",
+      "query_variants": [
+        "electrical substation",
+        "power distribution substation"
+      ]
+    },
+    {
+      "filename": "pipeline.jpg",
+      "slide": "08_P18",
+      "purpose": "真实燃料管线设施通用场景，非2021事件现场",
+      "search_query": "oil pipeline valves",
+      "matched_query": "petroleum pipeline",
+      "orientation": "landscape",
+      "provider": "wikimedia",
+      "stage": "all",
+      "title": "OIL PIPELINE ON THE BEACH - NARA - 546402.jpg",
+      "author": "John Vachon",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:OIL_PIPELINE_ON_THE_BEACH_-_NARA_-_546402.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/OIL_PIPELINE_ON_THE_BEACH_-_NARA_-_546402.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license_name": "Public Domain",
+      "license_url": "",
+      "license_tier": "no-attribution",
+      "attribution_required": false,
+      "width": 3000,
+      "height": 2032,
+      "attribution_text": "pipeline.jpg — \"OIL PIPELINE ON THE BEACH - NARA - 546402.jpg\" by John Vachon via Wikimedia Commons — license: Public Domain",
+      "selection_method": "visual-thumbnail",
+      "status": "promoted",
+      "query_variants": [
+        "petroleum pipeline",
+        "oil pipeline facility"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-05T13:37:53.132217Z",
+  "license_verification": "provider metadata used; manual review recommended for external delivery"
+}

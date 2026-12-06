@@ -1,0 +1,361 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "C:\\LYX\\02_Courses\\05_大三上\\能源互联网\\Energy_Cybersecurity_Seminar\\02_刘酝潇_真实案例与影响传播\\工业纪实_三页样板",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "e4b28c5f55b1f8c0048d66816c5f72a741c054a2a1891ceb7c6d82780abfc199",
+    "file_count": 3,
+    "files": [
+      {
+        "file": "P12.svg",
+        "sha256": "036e6266607769813ced8a90ca942a507a28cbe4c256ce84b5481968abf54f2e"
+      },
+      {
+        "file": "P13.svg",
+        "sha256": "7615fac384a9a5f853cf790e391b410d829188fc91b8054a6ac76931a937e495"
+      },
+      {
+        "file": "P19.svg",
+        "sha256": "16755eac1d964b7a953c22db3610853faeda5ab94220282d4e6d1f89d2a439c6"
+      }
+    ]
+  },
+  "summary": {
+    "total": 3,
+    "passed": 0,
+    "warnings": 3,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 4,
+      "issues": [
+        {
+          "file": "P12.svg",
+          "message": "6 ungrouped top-level Slide-local element(s) in svg_output (<image> #2, <rect> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "P13.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (7 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): labels:fill '#252522' -> None; labels:font-weight 'bold' -> None; labels:text-anchor None -> 'middle' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "P13.svg",
+          "message": "4 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <text> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "P19.svg",
+          "message": "5 ungrouped top-level Slide-local element(s) in svg_output (<rect> #2, <text> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {
+      "#292723": [
+        "P19.svg"
+      ],
+      "#A79A8D": [
+        "P19.svg"
+      ],
+      "#E8DCCD": [
+        "P19.svg"
+      ]
+    },
+    "fonts": {
+      "Arial": [
+        "P12.svg"
+      ]
+    },
+    "sizes": {
+      "46": [
+        "P19.svg"
+      ],
+      "48": [
+        "P12.svg"
+      ],
+      "49": [
+        "P12.svg"
+      ]
+    }
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 3,
+    "totals": {
+      "text_elements": 52,
+      "image_placements": 1,
+      "icons": 0,
+      "svg_geometry_elements": 27,
+      "preset_shapes": 0,
+      "page_frame_elements": 0,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 1,
+      "icons": 0,
+      "presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": 0,
+    "geometry_elements": {
+      "circle": 8,
+      "ellipse": 0,
+      "line": 1,
+      "path": 11,
+      "polygon": 2,
+      "polyline": 0,
+      "rect": 5
+    },
+    "preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_page_max_frame_share_range": [
+      0.5847,
+      0.5847
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "P12.svg",
+      "path": "Energy_Cybersecurity_Seminar\\02_刘酝潇_真实案例与影响传播\\工业纪实_三页样板\\svg_output\\P12.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "6 ungrouped top-level Slide-local element(s) in svg_output (<image> #2, <rect> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 10,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ukraine.jpg"
+            ],
+            "max_frame_share": 0.5847
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial"
+        ],
+        "text_elements": 10,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "font_families": [
+            "Arial"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "48": 1,
+          "49": 1
+        }
+      },
+      "passed": true,
+      "source_sha256": "036e6266607769813ced8a90ca942a507a28cbe4c256ce84b5481968abf54f2e"
+    },
+    {
+      "file": "P13.svg",
+      "path": "Energy_Cybersecurity_Seminar\\02_刘酝潇_真实案例与影响传播\\工业纪实_三页样板\\svg_output\\P13.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (7 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): labels:fill '#252522' -> None; labels:font-weight 'bold' -> None; labels:text-anchor None -> 'middle' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "4 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <text> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 19,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 8,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 2,
+              "path": 9
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial"
+        ],
+        "text_elements": 19,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "7615fac384a9a5f853cf790e391b410d829188fc91b8054a6ac76931a937e495"
+    },
+    {
+      "file": "P19.svg",
+      "path": "Energy_Cybersecurity_Seminar\\02_刘酝潇_真实案例与影响传播\\工业纪实_三页样板\\svg_output\\P19.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "5 ungrouped top-level Slide-local element(s) in svg_output (<rect> #2, <text> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 23,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 2
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial"
+        ],
+        "text_elements": 23,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#292723",
+            "#A79A8D",
+            "#E8DCCD"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "46": 2
+        }
+      },
+      "passed": true,
+      "source_sha256": "16755eac1d964b7a953c22db3610853faeda5ab94220282d4e6d1f89d2a439c6"
+    }
+  ]
+}
