@@ -1,5 +1,6 @@
+param([Parameter(Mandatory=$true)][string]$Name)
 $ErrorActionPreference = 'Stop'
-$source = Get-ChildItem -LiteralPath $PSScriptRoot -Filter '*.pptx' | Select-Object -First 1
+$source = Get-Item -LiteralPath (Join-Path $PSScriptRoot ($Name + '.pptx'))
 $preview = Join-Path $PSScriptRoot 'previews'
 [IO.Directory]::CreateDirectory($preview) | Out-Null
 $app = New-Object -ComObject PowerPoint.Application

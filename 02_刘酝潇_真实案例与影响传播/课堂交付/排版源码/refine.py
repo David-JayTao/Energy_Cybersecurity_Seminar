@@ -9,6 +9,7 @@ from fontTools import subset
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 from lxml import etree as E
+from page_copy import paragraphs, replacements
 
 source, destination = map(Path,sys.argv[1:3])
 A='http://schemas.openxmlformats.org/drawingml/2006/main'
@@ -18,19 +19,6 @@ q=lambda ns,tag:f'{{{ns}}}{tag}'
 face='Noto Sans SC'
 usage=defaultdict(set)
 fonts={b:instantiateVariableFont(TTFont(sys.argv[3]),{'wght':700 if b else 400},updateFontNames=True) for b in (False,True)}
-additions={
-11:[(56,618,1160,15,'比较两案时，先定位改变运行状态的动作，再看服务损失和恢复条件。')],
-12:[(462,644,760,14,'客户数按配电服务统计，停电时长随区域而异。')],
-13:[(325,636,890,14,'SCADA 组织监控与数据采集，HMI 是操作员界面，RTU 连接通信与执行回路。')],
-14:[(86,580,1100,15,'核对控制记录、开关位置与实际停电范围，才能判断设备动作造成的影响。')],
-15:[(83,624,1120,15,'例如备用馈线容量不足时，只能在安全约束内恢复部分负荷。')],
-16:[(76,637,1120,14,'上轨看负荷是否重新得电，下轨还要确认监视数据和控制回路可信。')],
-17:[(530,209,685,13,'例：只读账号与跨站操作账号对应不同风险。'),(530,364,685,13,'联络线和剩余容量会改变同一次分闸的后果。'),(530,519,685,13,'远控不可用时，调度和到场时间会延长现场恢复。')],
-18:[(572,487,650,13,'停运决定可用公司的国会听证陈述交叉核对。')],
-19:[(55,622,680,14,'证据重点：操作记录、开关位置与客户失电。'),(812,622,414,14,'证据重点：停运指令与安全重启依据。')],
-20:[(242,297,980,16,'验证操作时，比对请求、授权记录和实际设备反馈。'),(242,506,980,16,'恢复演练应明确降级、停运和安全重启的判断条件。')]
-}
-
 def change(rp, text):
     bold=rp.get('b')=='1'
     usage[bold].update(map(ord,text))
@@ -42,7 +30,11 @@ def change(rp, text):
 
 def annotate(tree, ident, item, page):
     x,y,w,pt,text=item
-    ink='E8DCCD' if page in (11,14,20) or (page==19 and x>800) else '665C52'
+    ink='E8DCCD' if page in (11,20) or (page==14 and y>380) or (page==19 and x>800) else '252522'
+    font=fonts[False]
+    cmap=font.getBestCmap()
+    width=sum(font['hmtx'].metrics[cmap[ord(c)]][0] for c in text)*pt/0.75/font['head'].unitsPerEm
+    assert width<=w, (page,text,width,w)
     sp=E.SubElement(tree,q(P,'sp'))
     nv=E.SubElement(sp,q(P,'nvSpPr'))
     E.SubElement(nv,q(P,'cNvPr'),id=str(ident),name='课堂补充')
@@ -87,12 +79,26 @@ with ZipFile(source) as src:
         part=f'ppt/slides/slide{page-10}.xml'
         root=E.fromstring(src.read(part))
         tree=root.find('.//'+q(P,'spTree'))
-        for r in root.findall('.//'+q(A,'r')):
+        for shape in list(tree):
+            name=shape.find('./'+q(P,'nvSpPr')+'/'+q(P,'cNvPr'))
+            if name is not None and name.get('name')=='课堂补充':
+                tree.remove(shape)
+        for index,r in enumerate(root.findall('.//'+q(A,'r'))):
             rp=r.find(q(A,'rPr'))
+            t=r.find(q(A,'t'))
+            if index in replacements.get(page,{}):
+                t.text=replacements[page][index]
+                shape=next(e for e in r.iterancestors() if e.tag==q(P,'sp'))
+                xf=shape.find('./'+q(P,'spPr')+'/'+q(A,'xfrm'))
+                offset=xf.find(q(A,'off'))
+                x=int(offset.get('x'))/9525
+                right=1224
+                if page==19 and x<750: right=730
+                xf.find(q(A,'ext')).set('cx',str(round((right-x)*9525)))
             if rp.find(q(A,'ea')).get('typeface') not in ('猫啃网风雅宋','思源宋体 CN Heavy'):
                 change(rp,r.findtext(q(A,'t')))
         largest=max(int(x.get('id')) for x in tree.iter(q(P,'cNvPr')))
-        for i,item in enumerate(additions[page],largest+1): annotate(tree,i,item,page)
+        for i,item in enumerate(paragraphs[page],largest+1): annotate(tree,i,item,page)
         updates[part]=E.tostring(root)
     pres=E.fromstring(src.read('ppt/presentation.xml'))
     lst=pres.find(q(P,'embeddedFontLst'))
@@ -100,7 +106,7 @@ with ZipFile(source) as src:
     rel=E.fromstring(src.read(relpath))
     removed=set()
     for item in list(lst):
-        if item[0].get('typeface') not in ('等线','微软雅黑'): continue
+        if item[0].get('typeface') not in ('等线','微软雅黑',face): continue
         for style in item[1:]:
             link=next(x for x in rel if x.get('Id')==style.get(q(R,'id')))
             removed.add('ppt/'+link.get('Target'))

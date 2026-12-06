@@ -9,7 +9,7 @@ from fontTools.ttLib import TTFont
 import pymupdf,sys
 
 root=Path(__file__).parent
-deck=root/'第二部分_P11-P20_课堂终稿.pptx'
+deck=Path(sys.argv[2])
 sheet=Image.new('RGB',(1280,1800))
 with ZipFile(deck) as z, ZipFile(sys.argv[1]) as old, pymupdf.open(deck.with_suffix('.pdf')) as pdf:
     assert len(pdf)==10
